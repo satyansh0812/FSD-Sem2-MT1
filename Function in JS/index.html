@@ -1,0 +1,33 @@
+// JavaScript function are mainly classified into two types:
+// 1. User defined : These are the functions created by the programmer to perform a specific task.
+// 2. Built in : These are the predefined functions provided by JavaScript that we can directly use.
+
+
+// Function to add two numbers
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Add Two Numbers</title>
+</head>
+<body>
+
+    <input type="number" id="num1" placeholder="Enter first number">
+    <input type="number" id="num2" placeholder="Enter second number">
+
+    <button onclick="addNumbers()">Add</button>
+
+    <p id="result"></p>
+
+    <script>
+        function addNumbers() {
+            let a = Number(document.getElementById("num1").value);
+            let b = Number(document.getElementById("num2").value);
+
+            let sum = a + b;
+
+            document.getElementById("result").innerHTML = "Sum = " + sum;
+        }
+    </script>
+
+</body>
+</html>
